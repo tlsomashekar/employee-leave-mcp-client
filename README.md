@@ -1,8 +1,8 @@
 # Employee Leave MCP Client
 
-A Java / Spring AI companion application that uses Gemini to answer leave questions through a remote **Model Context Protocol (MCP)** tool. Learn tool discovery, remote invocation, and the boundary between a model and business data.
+A Java / Spring AI companion application that uses Gemini to answer leave questions through a remote **Model Context Protocol (MCP)** tool. It consumes the leave server’s balance capability over Streamable HTTP.
 
-Part of the [Employee Leave AI Assistant](https://github.com/tlsomashekar/employee-leave-ai-assistant). Its `docs/` directory contains the shared learning handbook, roadmap, and experiment log.
+Part of the [Employee Leave AI Assistant](https://github.com/tlsomashekar/employee-leave-ai-assistant). Shared concepts, diagrams for revision, interview questions, roadmap, and experiment log live in the separate [Handbook-ai repository](https://github.com/tlsomashekar/Handbook-ai).
 
 ## How it works
 
@@ -66,12 +66,6 @@ Invoke-RestMethod 'http://localhost:8081/mcp-chat?question=What%20is%20John%27s%
 
 Next exercises: test discovery/invocation, expose policy and date tools, verify local/remote parity, and demonstrate server-down behavior.
 
-## Interview questions
+## Knowledge bank
 
-1. What does MCP add compared with calling a Java method directly?
-2. Who chooses the tool, and who executes it?
-3. How does the model learn the tool’s arguments?
-4. What happens when the server is unavailable?
-5. Where should employee authorization be enforced?
-
-The main project’s handbook provides short answers, diagrams, and follow-up experiments.
+See [Handbook-ai](https://github.com/tlsomashekar/Handbook-ai) for the learning handbook and [interview question bank](https://github.com/tlsomashekar/Handbook-ai/blob/main/interviews/QUESTIONS.md).

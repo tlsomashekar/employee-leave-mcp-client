@@ -1,8 +1,10 @@
 # Employee Leave MCP Client
 
+[![CI](https://github.com/tlsomashekar/employee-leave-mcp-client/actions/workflows/ci.yml/badge.svg)](https://github.com/tlsomashekar/employee-leave-mcp-client/actions/workflows/ci.yml)
+
 A Java / Spring AI companion application that uses Gemini to answer leave questions through a remote **Model Context Protocol (MCP)** tool. It consumes the leave server’s balance capability over Streamable HTTP.
 
-Part of the [Employee Leave AI Assistant](https://github.com/tlsomashekar/employee-leave-ai-assistant). Shared concepts, diagrams for revision, interview questions, roadmap, and experiment log live in the separate [Handbook-ai repository](https://github.com/tlsomashekar/Handbook-ai).
+Part of the [Employee Leave AI Assistant](https://github.com/tlsomashekar/employee-leave-ai-assistant). Shared concepts, diagrams for revision, interview questions, roadmap, experiment log, and the [session log](https://github.com/tlsomashekar/Handbook-ai/blob/main/docs/SESSION-LOG.md) live in the separate [Handbook-ai repository](https://github.com/tlsomashekar/Handbook-ai).
 
 ## How it works
 
@@ -58,14 +60,17 @@ Invoke-RestMethod 'http://localhost:8081/mcp-chat?question=What%20is%20John%27s%
 
 ## Current status
 
-- Source compiles; the 1 November 2026 Maven run executed **0 tests** because test annotations are disabled.
-- End-to-end model/tool behavior has not been verified by the review.
+Updated 29 December 2026 — see the [session log](https://github.com/tlsomashekar/Handbook-ai/blob/main/docs/SESSION-LOG.md) for evidence.
+
+- Builds at **Java 21**: the release-17 mismatch is fixed — `java.version=21` now drives the compiler release (commit `f09d5a3`).
+- Spring AI BOM is **2.1.1** (upgraded from 2.0.1 in the same commit). Startup and end-to-end MCP behavior after the bump are **not yet re-verified** — recorded as an open item.
+- A CI workflow now runs the same offline build as the server repo; the badge reflects it once the first push completes.
+- Both apps were run successfully by the owner and produced outputs; the reviewed end-to-end model/tool trace is still to be captured as a recorded experiment.
 - Only balance is currently exposed over MCP; the server’s local tools offer additional capabilities.
 - Memory, employee authorization, and custom API failure handling are not implemented.
-- The compiler reported release 17 despite source/target properties set to 21; aligning configuration is planned.
 
-Next exercises: test discovery/invocation, expose policy and date tools, verify local/remote parity, and demonstrate server-down behavior.
+Next exercises: verify the 2.1.1 startup end-to-end, test discovery/invocation, expose policy and date tools, verify local/remote parity, and demonstrate server-down behavior.
 
 ## Knowledge bank
 
-See [Handbook-ai](https://github.com/tlsomashekar/Handbook-ai) for the learning handbook and [interview question bank](https://github.com/tlsomashekar/Handbook-ai/blob/main/interviews/QUESTIONS.md).
+See [Handbook-ai](https://github.com/tlsomashekar/Handbook-ai) for the learning handbook, [session log](https://github.com/tlsomashekar/Handbook-ai/blob/main/docs/SESSION-LOG.md), and [interview question bank](https://github.com/tlsomashekar/Handbook-ai/blob/main/interviews/QUESTIONS.md).

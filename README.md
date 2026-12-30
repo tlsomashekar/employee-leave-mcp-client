@@ -69,7 +69,7 @@ Updated 29 December 2026 — see the [session log](https://github.com/tlsomashek
 - Only balance is currently exposed over MCP; the server’s local tools offer additional capabilities.
 - Memory, employee authorization, and custom API failure handling are not implemented.
 
-Next exercises: verify the 2.1.1 startup end-to-end, test discovery/invocation, expose policy and date tools, verify local/remote parity, and demonstrate server-down behavior.
+Next exercises: capture the live discovery/invocation trace, run server-up session for M5 evidence, Gemini comparison after quota reset, and update SESSION-LOG.md with recorded experiments.
 
 ## Knowledge bank
 
